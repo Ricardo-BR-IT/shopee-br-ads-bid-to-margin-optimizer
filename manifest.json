@@ -1,0 +1,28 @@
+{
+  "slug": "shopee-br-ads-bid-to-margin-optimizer",
+  "name": "shopee-br-ads-bid-to-margin-optimizer",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • AdTech & Profitability",
+  "pitch_summary": "Automates real-time bid adjustments by calculating the 'True Net Margin' per SKU—subtracting the 20% total platform take (14% commission + 6% FSS) and fixed item fees—to ensure ad spend never exceeds the break-even ROAS threshold.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "sync_sku_cost_basis",
+    "calculate_dynamic_bid_ceiling",
+    "push_ad_bid_adjustment"
+  ],
+  "sample_payload": {
+    "shop_id": 12345678,
+    "item_id": 987654321,
+    "cogs_brl": 45.5,
+    "fss_enabled": true,
+    "fixed_fee_brl": 3.0,
+    "target_net_margin_pct": 0.15,
+    "current_ad_spend_brl": 120.4
+  },
+  "scopes": [
+    "seller.product",
+    "seller.order",
+    "seller.ads"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIcN7aohe0y1lO6g39MZ0Y"
+}
